@@ -12,7 +12,7 @@
 <p>– GNS3 VM의 /usr/share/ovmf/디렉토리로 “OVMF-20160813.fd” 파일 sftp로 전송
 <p>(gns3/gns3)
 
-<p>4. New appliance template
+<p>4. New (appliance) template
 <p>File > import an appliance template file > cisco-nxosv9k.gns3a (6k) > Next > Next
 
 <p>5. gns3에서 vnet 등록
