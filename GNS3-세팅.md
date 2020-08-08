@@ -3,7 +3,7 @@
 <p>GNS3-2.1.17-all-in-one-regular.exe
 
 <p>3. GNS3 실행(Setup Wizard)
-<p>1) Run modern IOS
+<p>1) Run appliances in a virtual machine
 <p>2) C:\Program Files\GNS3\gns3server.EXE
 <p>127.0.0.1
 <p>3080 TCP
