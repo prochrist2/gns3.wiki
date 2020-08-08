@@ -18,10 +18,11 @@
 <p>5. gns3에서 vnet 등록
 <p>C:\Windows\System32\vnetlib.dll 복사
 
-<p>6. zabbix 서버 등록
+<p>6. VMware 서버 등록
 <p>1) Edit > Preferences > VMware > VMware VMs > New > Run this VMware VM on my local computer > VM list 선택
 <p>2) Edit > Network Tab > Adapters 2 > Allow GNS3 to override non custom VMware adapter 체크
+<p>3) Edit > Preferences > VMware > Advanced local settings > vmnet2 to vmnet19 Configure
 <p>
-<p>7. zabbix 서버 Virtual Machine Settings
+<p>7. VMware 서버 Virtual Machine Settings
 <p>1) Network Adapter : Custom(VMnet2) – 스위치 연동
 <p>2) Network Adapter2 : NAT – 외부(인터넷) 접속
