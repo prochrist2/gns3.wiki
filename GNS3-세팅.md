@@ -26,3 +26,8 @@
 <p>7. VMware 서버 Virtual Machine Settings
 <p>1) Network Adapter : Custom(VMnet2) – 스위치 연동
 <p>2) Network Adapter2 : NAT – 외부(인터넷) 접속
+
+<p>8. N9K License
+<p>config
+<p> license grace-period
+<p> end
